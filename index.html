@@ -97,8 +97,8 @@
 
           <div class="hero-metrics">
             <div>
-              <div id="stat-total-apps" class="metric-val tabular">12</div>
-              <div class="metric-lbl">تطبيقاً موثوقاً</div>
+              <div id="stat-total-apps" class="metric-val tabular">45</div>
+              <div class="metric-lbl">تطبيقاً مشهوراً</div>
             </div>
             <div class="metric-sep">
               <div class="metric-val tabular">4 أنظمة</div>
@@ -148,6 +148,7 @@
             <option value="all">جميع التراخيص</option>
             <option value="مجاني">مجاني</option>
             <option value="مفتوح المصدر">مفتوح المصدر</option>
+            <option value="تجريبي">تجريبي</option>
           </select>
           <div class="view-toggle" role="group" aria-label="طريقة العرض">
             <button id="view-grid-btn" type="button" class="view-btn is-active" aria-label="عرض شبكي">
@@ -168,6 +169,9 @@
       </div>
 
       <div id="apps-container" class="apps-grid"></div>
+      <div id="load-more-wrap" style="display:none;justify-content:center;margin-top:24px;">
+        <button id="load-more-btn" type="button" class="btn btn-secondary" style="height:42px;padding:0 26px;"></button>
+      </div>
 
       <div id="empty-state" class="empty-state">
         <h3 style="margin:0 0 6px;">لم يتم العثور على تطبيقات مطابقة</h3>
@@ -239,10 +243,11 @@
         <div class="footer-col">
           <h4>الأقسام الشائعة</h4>
           <ul class="footer-list">
+            <li><button type="button" data-quick-cat="تواصل واجتماعي">تواصل واجتماعي</button></li>
+            <li><button type="button" data-quick-cat="متصفحات وإنترنت">متصفحات وإنترنت</button></li>
             <li><button type="button" data-quick-cat="تصميم ومونتاج">تصميم ومونتاج</button></li>
             <li><button type="button" data-quick-cat="برمجة وتطوير">برمجة وتطوير</button></li>
-            <li><button type="button" data-quick-cat="أدوات النظام">أدوات النظام</button></li>
-            <li><button type="button" data-quick-cat="حماية وشبكات">حماية وشبكات</button></li>
+            <li><button type="button" data-quick-cat="ألعاب">ألعاب ومنصات</button></li>
           </ul>
         </div>
         <div class="footer-col">
@@ -257,7 +262,7 @@
       </div>
       <div class="footer-bottom">
         <span>© 2026 Rami Soft — جميع الحقوق محفوظة.</span>
-        <span>واجهة عرض تفاعلية جاهزة للربط بروابط التحميل الرسمية أو الخادم الخاص بك.</span>
+        <span>جميع أزرار التحميل المباشرة توجّهك إلى الصفحات الرسمية للمطورين لضمان الأمان.</span>
       </div>
     </div>
   </footer>
@@ -342,12 +347,14 @@
           <div class="form-field">
             <label for="req-cat">الفئة</label>
             <select id="req-cat" class="form-input">
-              <option value="إنتاجية">إنتاجية</option>
+              <option value="تواصل واجتماعي">تواصل واجتماعي</option>
+              <option value="متصفحات وإنترنت">متصفحات وإنترنت</option>
+              <option value="وسائط">وسائط</option>
               <option value="تصميم ومونتاج">تصميم ومونتاج</option>
               <option value="برمجة وتطوير">برمجة وتطوير</option>
+              <option value="إنتاجية">إنتاجية</option>
               <option value="أدوات النظام">أدوات النظام</option>
               <option value="حماية وشبكات">حماية وشبكات</option>
-              <option value="وسائط">وسائط</option>
               <option value="ألعاب">ألعاب</option>
             </select>
           </div>
@@ -370,6 +377,7 @@
 
   <div id="toast-container" class="toast-stack" aria-live="polite"></div>
 
+  <script src="apps-data.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

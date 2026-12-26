@@ -1,13 +1,17 @@
 # Rami Soft
 
-منصة عربية متجاوبة (`RTL`) لتحميل التطبيقات والبرامج لأنظمة Windows وAndroid وmacOS وLinux.
+منصة عربية متجاوبة (`RTL`) تضم **45 من أشهر التطبيقات والبرامج** لأنظمة Windows وAndroid وmacOS وLinux، مع روابط تنزيل مباشرة إلى الصفحات الرسمية للمطورين.
 
-## المزايا
-- بحث فوري وتصفية حسب النظام والفئة والترخيص.
-- ترتيب التطبيقات حسب الأكثر تحميلاً، الأعلى تقييماً، الأحدث، أو الأصغر حجماً.
-- التبديل بين العرض الشبكي والقائمة + دعم الوضع الفاتح والداكن.
-- نافذة تفاصيل لكل تطبيق تشمل متطلبات التشغيل، سجل التحديثات، بصمة `SHA-256`، والمراجعات.
-- مدير تحميلات وقائمة مفضلة ونموذج لطلب إضافة تطبيق جديد (محفوظة في `localStorage`).
+## الأقسام المتاحة (45 تطبيقاً)
+- **تواصل واجتماعي (6):** WhatsApp, Telegram, Discord, Zoom, Microsoft Teams, Slack
+- **متصفحات وإنترنت (4):** Google Chrome, Firefox, Brave, Opera GX
+- **وسائط (5):** VLC, Spotify, Audacity, HandBrake, Kodi
+- **تصميم ومونتاج (7):** CapCut, Canva, Blender, OBS Studio, GIMP, Krita, Inkscape
+- **برمجة وتطوير (6):** VS Code, Git, Python, Node.js, Android Studio, Postman
+- **إنتاجية (4):** Notion, Obsidian, LibreOffice, Adobe Acrobat Reader
+- **أدوات النظام (5):** 7-Zip, WinRAR, LocalSend, Everything Search, qBittorrent
+- **حماية وشبكات (4):** WireGuard, Malwarebytes, Bitwarden, Proton VPN
+- **ألعاب (4):** Steam, Epic Games Launcher, Roblox, Godot Engine
 
 ## الرابط المباشر
-`https://ramipro790-bot.github.io/rami-soft/`
+https://ramipro790-bot.github.io/rami-soft/
