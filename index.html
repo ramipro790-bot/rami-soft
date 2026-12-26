@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Rami Soft — منصة عربية موثوقة لتحميل البرامج والتطبيقات والألعاب بروابط مباشرة لأنظمة ويندوز، أندرويد، ماك، ولينكس." />
+  <title>Rami Soft — تحميل التطبيقات والبرامج بروابط مباشرة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brand-link">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3v11"></path>
+            <path d="m7.5 10 4.5 4.5L16.5 10"></path>
+            <path d="M5 18.5h14"></path>
+          </svg>
+        </span>
+        <span>
+          <span class="brand-name">Rami Soft</span>
+          <span class="brand-sub">مكتبة التطبيقات الموثوقة</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="التنقل الرئيسي">
+        <a href="#catalog" class="nav-link is-active">الرئيسية</a>
+        <a href="#trending" class="nav-link">الأكثر تحميلاً</a>
+        <button type="button" class="nav-link" data-quick-cat="ألعاب">الألعاب</button>
+        <button type="button" class="nav-link" data-quick-cat="برمجة وتطوير">المطورون</button>
+        <button type="button" class="nav-link" id="nav-request-btn">اطلب برنامجاً</button>
+      </nav>
+
+      <div class="header-actions">
+        <div class="search-compact">
+          <input id="header-search" type="search" placeholder="ابحث عن تطبيق... ( / )" aria-label="بحث سريع" />
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m20 20-3.5-3.5"></path>
+          </svg>
+        </div>
+
+        <button id="theme-toggle" type="button" class="btn btn-secondary btn-icon" aria-label="تبديل المظهر الفاتح والداكن">
+          <svg id="theme-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path>
+          </svg>
+        </button>
+
+        <button id="open-favorites-btn" type="button" class="btn btn-secondary" aria-label="قائمة المفضلة">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+          </svg>
+          <span class="btn-label-desktop">المفضلة</span>
+          <span id="favorites-count" class="count-pill tabular">0</span>
+        </button>
+
+        <button id="open-downloads-btn" type="button" class="btn btn-primary" aria-label="مدير التحميلات">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3v12"></path>
+            <path d="m7 10 5 5 5-5"></path>
+            <path d="M5 20h14"></path>
+          </svg>
+          <span class="btn-label-desktop">التحميلات</span>
+          <span id="downloads-count" class="count-pill tabular">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <h1>برامجك وتطبيقاتك الموثوقة، في مكان واحد وبرابط مباشر</h1>
+          <p>
+            منصة <strong>Rami Soft</strong> تجمع أحدث الإصدارات الرسمية والمجانية لأنظمة ويندوز، أندرويد، ماك، ولينكس دون إعلانات مزعجة أو حزم إضافية غير مرغوب فيها.
+          </p>
+
+          <div class="hero-search">
+            <input id="hero-search" type="search" placeholder="ابحث باسم البرنامج، المطور، أو الفئة..." aria-label="ابحث عن البرامج والتطبيقات" />
+            <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="m20 20-3.5-3.5"></path>
+            </svg>
+            <button id="hero-search-btn" type="button" class="btn btn-primary">بحث</button>
+          </div>
+
+          <div class="chip-row">
+            <span class="chip-label">النظام:</span>
+            <div id="platform-pills" style="display:flex;gap:6px;flex-shrink:0;"></div>
+          </div>
+
+          <div class="hero-metrics">
+            <div>
+              <div id="stat-total-apps" class="metric-val tabular">12</div>
+              <div class="metric-lbl">تطبيقاً موثوقاً</div>
+            </div>
+            <div class="metric-sep">
+              <div class="metric-val tabular">4 أنظمة</div>
+              <div class="metric-lbl">ويندوز، ماك، أندرويد، لينكس</div>
+            </div>
+            <div class="metric-sep">
+              <div class="metric-val is-success tabular">100%</div>
+              <div class="metric-lbl">فحص SHA-256</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img class="hero-visual-img" src="assets/hero-showcase.jpg" alt="عرض جمالي لأيقونات تطبيقات زجاجية ضمن واجهة Rami Soft" />
+          <div id="spotlight-card" class="hero-spotlight"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trending -->
+    <section id="trending" class="section">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">الأكثر تحميلاً هذا الأسبوع</h2>
+          <p class="section-subtitle">أفضل الخيارات التي يعتمد عليها المستخدمون يومياً</p>
+        </div>
+        <button id="view-top-rated-btn" type="button" class="text-link">عرض الأعلى تقييماً</button>
+      </div>
+      <div id="trending-grid" class="trending-grid"></div>
+    </section>
+
+    <!-- Catalog -->
+    <section id="catalog" class="section">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">تصفح مكتبة التطبيقات</h2>
+          <p id="catalog-count-label" class="section-subtitle">عرض جميع التطبيقات المتاحة</p>
+        </div>
+        <div class="controls-group">
+          <select id="sort-select" class="select-input" aria-label="ترتيب التطبيقات">
+            <option value="downloads">الأكثر تحميلاً</option>
+            <option value="rating">الأعلى تقييماً</option>
+            <option value="newest">الأحدث تحديثاً</option>
+            <option value="size">الأصغر حجماً</option>
+          </select>
+          <select id="license-select" class="select-input" aria-label="تصفية حسب الترخيص">
+            <option value="all">جميع التراخيص</option>
+            <option value="مجاني">مجاني</option>
+            <option value="مفتوح المصدر">مفتوح المصدر</option>
+          </select>
+          <div class="view-toggle" role="group" aria-label="طريقة العرض">
+            <button id="view-grid-btn" type="button" class="view-btn is-active" aria-label="عرض شبكي">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+            </button>
+            <button id="view-list-btn" type="button" class="view-btn" aria-label="عرض قائمة">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div id="category-tabs" class="chip-row category-strip" role="tablist" aria-label="فئات التطبيقات"></div>
+
+      <div id="active-filters-bar" class="active-filters">
+        <span id="active-filters-text"></span>
+        <button id="reset-filters-btn" type="button" class="text-link">إعادة ضبط الفلاتر</button>
+      </div>
+
+      <div id="apps-container" class="apps-grid"></div>
+
+      <div id="empty-state" class="empty-state">
+        <h3 style="margin:0 0 6px;">لم يتم العثور على تطبيقات مطابقة</h3>
+        <p style="margin:0 0 18px;color:var(--text-muted);font-size:14px;">جرّب تعديل كلمات البحث أو إزالة الفلاتر الحالية، أو اطلب إضافة التطبيق إلى مكتبة Rami Soft.</p>
+        <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
+          <button id="empty-reset-btn" type="button" class="btn btn-secondary">عرض جميع التطبيقات</button>
+          <button id="empty-request-btn" type="button" class="btn btn-primary">اطلب هذا التطبيق</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Pillars -->
+    <section class="section" style="border-bottom:0;">
+      <div class="pillars">
+        <div class="pillar">
+          <div class="pillar-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <h3>فحص أمان وبصمة رقمية</h3>
+          <p>كل نسخة تُراجع ببصمة SHA-256 للتحقق من سلامة الملف وخلوه من البرمجيات الخبيثة أو التعديلات غير الرسمية.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <h3>تحميل مباشر بدون انتظار</h3>
+          <p>روابط نظيفة وسريعة دون صفحات إعلانية متكررة أو عدّادات انتظار، مع دعم اختيار نسخة النظام المناسبة لك.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+          </div>
+          <h3>تحديثات موثقة وسجل تغييرات</h3>
+          <p>نحتفظ برقم الإصدار وتاريخ التحديث وملخص أبرز التحسينات ومتطلبات التشغيل لكل برنامج بوضوح.</p>
+        </div>
+      </div>
+
+      <div class="request-banner">
+        <div>
+          <h2>تبحث عن برنامج غير موجود في القائمة؟</h2>
+          <p>أرسل لنا اسم التطبيق أو الأداة التي تحتاجها وسنقوم بمراجعتها وإضافتها بروابط رسمية وآمنة في أقرب وقت.</p>
+        </div>
+        <button id="banner-request-btn" type="button" class="btn btn-primary" style="height:44px;padding:0 22px;">اطلب إضافة تطبيق</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="margin-bottom:10px;">
+            <span class="brand-mark" style="width:32px;height:32px;border-radius:9px;" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v11"/><path d="m7.5 10 4.5 4.5L16.5 10"/><path d="M5 18.5h14"/></svg>
+            </span>
+            <span class="brand-name" style="font-size:16px;">Rami Soft</span>
+          </div>
+          <p style="margin:0;font-size:13px;color:var(--text-muted);max-width:260px;">دليلك العربي النظيف والمرتب لتحميل التطبيقات والأدوات الرقمية بأمان وسرعة.</p>
+        </div>
+        <div class="footer-col">
+          <h4>الأنظمة</h4>
+          <ul class="footer-list">
+            <li><button type="button" data-footer-os="Windows">برامج ويندوز (Windows)</button></li>
+            <li><button type="button" data-footer-os="Android">تطبيقات أندرويد (APK)</button></li>
+            <li><button type="button" data-footer-os="macOS">برامج ماك (macOS)</button></li>
+            <li><button type="button" data-footer-os="Linux">حزم لينكس (Linux)</button></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>الأقسام الشائعة</h4>
+          <ul class="footer-list">
+            <li><button type="button" data-quick-cat="تصميم ومونتاج">تصميم ومونتاج</button></li>
+            <li><button type="button" data-quick-cat="برمجة وتطوير">برمجة وتطوير</button></li>
+            <li><button type="button" data-quick-cat="أدوات النظام">أدوات النظام</button></li>
+            <li><button type="button" data-quick-cat="حماية وشبكات">حماية وشبكات</button></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>حول المنصة</h4>
+          <ul class="footer-list">
+            <li><button type="button" id="footer-request-link">طلب إضافة برنامج</button></li>
+            <li><button type="button" id="footer-favorites-link">قائمة المفضلة</button></li>
+            <li><button type="button" id="footer-downloads-link">سجل التحميلات</button></li>
+            <li>سياسة الخصوصية والحقوق (DMCA)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Rami Soft — جميع الحقوق محفوظة.</span>
+        <span>واجهة عرض تفاعلية جاهزة للربط بروابط التحميل الرسمية أو الخادم الخاص بك.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Detail Modal -->
+  <div id="detail-modal" class="overlay" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+    <div class="overlay-backdrop" data-close-modal="detail-modal"></div>
+    <div class="modal-panel">
+      <div class="panel-head">
+        <div id="detail-header-content" style="display:flex;align-items:flex-start;gap:14px;min-width:0;"></div>
+        <button type="button" class="btn btn-secondary btn-icon" data-close-modal="detail-modal" aria-label="إغلاق">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div id="detail-body" class="panel-body"></div>
+    </div>
+  </div>
+
+  <!-- Downloads Drawer -->
+  <div id="downloads-drawer" class="overlay" role="dialog" aria-modal="true" aria-label="مدير التحميلات">
+    <div class="overlay-backdrop" data-close-modal="downloads-drawer"></div>
+    <aside class="drawer-panel">
+      <div class="panel-head">
+        <div>
+          <h2 style="margin:0;font-size:18px;">مدير التحميلات</h2>
+          <p style="margin:2px 0 0;font-size:12.5px;color:var(--text-muted);">تابع حالة التنزيلات والسجل المحفوظ</p>
+        </div>
+        <button type="button" class="btn btn-secondary btn-icon" data-close-modal="downloads-drawer" aria-label="إغلاق">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div id="downloads-list" class="panel-body" style="gap:12px;"></div>
+      <div class="panel-foot">
+        <span>تُحفظ السجلات محلياً</span>
+        <button id="clear-downloads-btn" type="button" class="btn btn-secondary" style="height:32px;font-size:12.5px;">مسح المكتملة</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Favorites Drawer -->
+  <div id="favorites-drawer" class="overlay" role="dialog" aria-modal="true" aria-label="المفضلة">
+    <div class="overlay-backdrop" data-close-modal="favorites-drawer"></div>
+    <aside class="drawer-panel">
+      <div class="panel-head">
+        <div>
+          <h2 style="margin:0;font-size:18px;">قائمة المفضلة</h2>
+          <p style="margin:2px 0 0;font-size:12.5px;color:var(--text-muted);">التطبيقات المحفوظة للرجوع إليها لاحقاً</p>
+        </div>
+        <button type="button" class="btn btn-secondary btn-icon" data-close-modal="favorites-drawer" aria-label="إغلاق">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div id="favorites-list" class="panel-body" style="gap:12px;"></div>
+    </aside>
+  </div>
+
+  <!-- Request App Modal -->
+  <div id="request-modal" class="overlay" role="dialog" aria-modal="true" aria-labelledby="request-modal-title">
+    <div class="overlay-backdrop" data-close-modal="request-modal"></div>
+    <div class="modal-panel modal-sm">
+      <div class="panel-head">
+        <h2 id="request-modal-title" style="margin:0;font-size:18px;">اطلب إضافة تطبيق جديد</h2>
+        <button type="button" class="btn btn-secondary btn-icon" data-close-modal="request-modal" aria-label="إغلاق">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <form id="request-form" class="panel-body" style="gap:14px;">
+        <div class="form-field">
+          <label for="req-name">اسم التطبيق أو البرنامج</label>
+          <input id="req-name" class="form-input" type="text" required placeholder="مثال: Notion أو WinRAR" />
+        </div>
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="req-os">نظام التشغيل</label>
+            <select id="req-os" class="form-input">
+              <option value="Windows">Windows</option>
+              <option value="Android">Android</option>
+              <option value="macOS">macOS</option>
+              <option value="Linux">Linux</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="req-cat">الفئة</label>
+            <select id="req-cat" class="form-input">
+              <option value="إنتاجية">إنتاجية</option>
+              <option value="تصميم ومونتاج">تصميم ومونتاج</option>
+              <option value="برمجة وتطوير">برمجة وتطوير</option>
+              <option value="أدوات النظام">أدوات النظام</option>
+              <option value="حماية وشبكات">حماية وشبكات</option>
+              <option value="وسائط">وسائط</option>
+              <option value="ألعاب">ألعاب</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="req-notes">رابط رسمي أو ملاحظات (اختياري)</label>
+          <textarea id="req-notes" class="form-textarea" rows="3" placeholder="أضف الموقع الرسمي للمطور أو رقم الإصدار المطلوب..."></textarea>
+        </div>
+        <div style="display:flex;justify-content:flex-end;gap:8px;padding-top:4px;">
+          <button type="button" class="btn btn-secondary" data-close-modal="request-modal">إلغاء</button>
+          <button type="submit" class="btn btn-primary">إرسال الطلب</button>
+        </div>
+        <div id="saved-requests-box" style="display:none;border-top:1px solid var(--border);padding-top:12px;">
+          <div style="font-size:12.5px;font-weight:600;color:var(--text-muted);margin-bottom:8px;">طلباتك السابقة:</div>
+          <ul id="saved-requests-list" style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:12.5px;"></ul>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="toast-container" class="toast-stack" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
